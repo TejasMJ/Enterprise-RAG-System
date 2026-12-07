@@ -1,0 +1,56 @@
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Environment Variables and Secrets
+.env
+.env.*
+!.env.example
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Processed and Generated Data
+data/processed/
+data/evaluation/
+data/metadata/
+
+# Raw Documents
+data/raw/
+
+# Vector Database
+vector_store/
+
+# Model Files
+models/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+
+# Generated Artifacts
+artifacts/
+
+# Test and Coverage Cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# IDE and Editor
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
